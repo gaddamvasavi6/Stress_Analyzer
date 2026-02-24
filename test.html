@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stress Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadQuestions()">
+
+<header>Campus Well - AI Stress & Wellness Analyzer</header>
+
+<nav>
+    <a href="index.html"><button>Home</button></a>
+    <a href="profile.html"><button>Profile</button></a>
+    <a href="test.html"><button>Test</button></a>
+    <a href="schedule.html"><button>Schedule</button></a>
+    <a href="suggestion.html"><button>Suggestions</button></a>
+    <a href="activities.html"><button>Activities</button></a> 
+</nav>
+
+<div class="page">
+    <div class="card">
+        <h2>Stress Test (Rate 1-5)</h2>
+
+        <div id="questions"></div>
+
+        <button class="main-btn" onclick="calculateStress()">Submit Test</button>
+
+        <div id="result"></div>
+        <canvas id="chart" width="300" height="300"></canvas>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<center><button class="main-btn"><a href="index.html"</a>Home</button>   <button class="main-btn"><a href ="schedule.html"</a> Next</button></center>
+
+</body>
+</html>

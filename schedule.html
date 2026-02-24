@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Schedule</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>Campus Well - AI Stress & Wellness Analyzer</header>
+
+<nav>
+    <a href="index.html"><button>Home</button></a>
+    <a href="profile.html"><button>Profile</button></a>
+    <a href="test.html"><button>Test</button></a>
+    <a href="schedule.html"><button>Schedule</button></a>
+    <a href="suggestion.html"><button>Suggestions</button></a>
+    <a href="activities.html"><button>Activities</button></a> 
+</nav>
+
+<div class="page">
+    <div class="card">
+        <h2>Daily Schedule</h2>
+
+        <label>📚Study / Work Hours</label>
+        <input type="number" id="studyHours">
+
+        <label>🏃‍♀️Exercise Hours</label>
+        <input type="number" id="exerciseHours">
+
+        <label>😴Sleep Hours</label>
+        <input type="number" id="sleepHours">
+
+        <button class="main-btn" onclick="generateSchedule()">Generate</button>
+
+        <div id="scheduleResult"></div>
+    </div>
+</div>
+      <center><button class="main-btn"><a href ="suggestion.html"</a> Next</button></center>
+<script src="script.js"></script>
+</body>
+</html>
